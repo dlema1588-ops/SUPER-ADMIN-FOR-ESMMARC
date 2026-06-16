@@ -1,0 +1,6 @@
+{
+  "name": "Esmarc Super Admin Console",
+  "description": "A comprehensive dashboard for Lema to manage shops, approve videos, control feature flags, exchange messages, send notifications, and monitor global analytics on Esmarc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
